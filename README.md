@@ -43,7 +43,7 @@ Select a screenshot to see the keys up close. Use the link below it to download 
 
 ## First calculation
 
-Open the downloaded `.exe` and enter **6 × 7**. Press <kbd>=</kbd> on the **fx-991EX** or **fx-991ES PLUS**. On the **fx-991CW**, press <kbd>EXE</kbd> instead. All three should display **42**.
+Open the downloaded `.exe` and enter <kbd>6</kbd> <kbd>×</kbd> <kbd>7</kbd>. Press <kbd>=</kbd> on the **fx-991EX** or **fx-991ES PLUS**. On the **fx-991CW**, press <kbd>EXE</kbd> instead. All three should display **42**.
 
 <p align="center">
   <img src="docs/images/six-times-seven.webp" width="480" alt="The 6, ×, 7 and equals keys followed by a display showing 42">
