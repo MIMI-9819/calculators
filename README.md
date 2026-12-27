@@ -48,7 +48,3 @@ Open the downloaded `.exe` and enter **6 × 7**. Press <kbd>=</kbd> on the **fx-
 <p align="center">
   <img src="docs/images/six-times-seven.webp" width="480" alt="The 6, ×, 7 and equals keys followed by a display showing 42">
 </p>
-
----
-
-<sub>The gallery shows real simulator screenshots. The cover, the example illustration and the restored edge of the ES PLUS are AI-generated.</sub>
